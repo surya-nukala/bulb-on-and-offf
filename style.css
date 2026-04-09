@@ -1,0 +1,90 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.dark{
+    width:100%;
+    height: 100vh;
+    background-color: rgb(28, 28, 34);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box{
+    width:450px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:1.25em;
+    padding: 10px 20px;
+}
+.dark .box i{
+    font-size: 40px;
+    font-weight: 520;
+}
+.dark .box button{
+    padding:10px 20px;
+    font-size: 15px;
+    font-weight: 550;
+    cursor: pointer;
+    transition:all ease-in 0.2s;
+    background-color: black;
+    color:white;
+    border-radius: 5px;
+    border:black;
+    outline: none;
+}
+.dark .box button:active{
+    scale:0.9;
+}
+.light{
+    width:100%;
+    height: 100vh;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.light .box{
+    width:200px;
+    height:200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:1.25em;
+    background-color: black;
+    border-radius: 10px;
+}
+.light .box i{
+    font-size: 40px;
+    font-weight: 520;
+    filter:drop-shadow(0 -25px 10px yellow);
+    animation: bounces linear 0.5s; 
+    color:white;
+}
+@keyframes bounces{
+    0%,100%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-20px);
+    }
+}
+.light .box button{
+    padding:10px 20px;
+    font-size: 15px;
+    font-weight: 550;
+    cursor: pointer;
+    transition:all ease-in 0.2s;
+    border-radius: 5px;
+    border:white;
+    outline: none;
+}
+.box button:active{
+    scale:0.9;
+}
